@@ -1,0 +1,165 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f084ce; 
+    color: #333333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: #FFFFFF; 
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;}
+
+header h1 {
+    margin: 0 0 10px 0;}
+
+nav a {
+    color: #3498db;
+    text-decoration:none;
+    font-weight: bold;}
+
+nav a:hover { 
+    text-decoration: underline;}
+
+section {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px  5px  rgba (0, 0, 0, 0);}
+
+h2 {
+     color: rgba(#2c3e50);
+     border-bottom: 2px solid #3498db;
+     padding-bottom: 5px;}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #7f8c8d;}
+
+input {
+    padding: 8px 12px;
+   cursor: pointer;}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Estilo para a tabela de administração */
+.tabela-admin {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabela-admin th, 
+.tabela-admin td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.tabela-admin th {
+    background-color: #1a252f;
+    color: white;
+}
+
+/* area onde ficam os botões de ação */
+
+.botoes-acao {
+    white-space: nowrap; /* Impede que os botões quebrem linha */
+}
+
+.bnt-salvar {
+    background-color: #27ae60;
+    color: white;
+    border-radius: 0;
+}
+
+.bnt-excluir {
+    background-color: #c0392b;
+    color: white;
+    border-radius: 4px;
+}
+
+.bnt-voltar {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Estilo para a foto de perfil */
+.foto-perfil {
+    width: 400px; /* Aumete o valor em pixels para o tamanho desejado */
+    height: 400px;  /* Mantenha o mesmo valor da largura para continuar um círculo perfeito */
+    border-radius: 0; /* Mantem o formato circular */
+    object-fit: cover;  /* Muito importante: faz a foto preencher o espaço sem distorcer ou esticar */
+    object-position: center top; /* foca no topo da imagem (seu rosto) */
+    display: block;      /* Garante que ela fique centralizada */
+    margin: 0 auto 15px auto;   /* Alinha no centro */
+    border: 3px solid #ff69b4; 
+    box-shadow: 0px 4px 10px rgba(187, 60, 166, 0.1); /* Adiciona uma sombra suave para dar profundidade */
+    
+}
+
+/* Cria o quadro em volta do seu nome e da foto */
+/* Atualize o estilo do quadro */
+.quadro-nome {
+    background-color: #a80f7d;
+    border: 1px solid #f0ade1; /* Uma borda clarinha para acabamento */
+    border-radius: 12px;
+    padding: 5px;
+    margin-bottom: 0px;
+    text-align: center; /* Garante que tudo continue centralizado */
+    max-width:fit-content; /* Ajusta o tamanho do quadro ao conteúdo */
+}
+
+/* Atualize o estilo do seu nome */
+.quadro-nome h1 {
+    color: #d859b0; /* Um tom de roxo para destacar */
+    font-size: 24px; /* Aumenta um pouco o tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    text-align: center; /* Centraliza o texto horizontalmente */
+}
+
+/* Alinha o menu e os links no centro da tela */
+header {
+    text-align: center;
+    margin-bottom: 30px; /* Dá um espaço confortável antes do 'Sobre mim' */
+}
+
+/* Deixa os links do menu mais elegantes e espaçados */
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.meu-botao {
+    display: inline-block;
+    padding: 10px 20px;          /* Espaço interno (altura e largura) */
+    background-color: #d859b0;   /* Cor de fundo do botão (branco) */
+    color: #FFFFFF;              /* Cor do texto (um roxo para contrastar) */
+    text-decoration: none;       /* Remove aquele sublinhado padrão de link */
+    border-radius: 20px;         /* Deixa as bordas arredondadas */
+    font-weight: bold;           /* Deixa o texto em negrito */
+    margin: 5px;                 /* Dá um espacinho entre um botão e outro */
+    border: 2px solid transparent; /* Base para uma borda opcional */
+    transition: all 0.3s ease;   /* Deixa o efeito de passar o mouse suave */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.meu-botao:hover {
+    background-color: #685c5d;   /* Inverte a cor do fundo para branco */
+    color: #000000;              /* MODIFICADO: Texto fica roxo quando passa o mouse */
+    border-color: #685c5d;        /* Adiciona uma bordinha branca */
+    cursor: pointer;             /* Garante que aparece a mãozinha do mouse */
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25); /* Sombra corrigida */
+    transform: translateY(-2px); /* Faz o botão subir 2 pixels de leve */
+    transition: all 0.3s ease;   /* Deixa o movimento suave */
+}
